@@ -1,4 +1,4 @@
-# Sistema simples de cálculo de multa 🚗🐍
+# Sistema simples de cálculo de multa 
 
 Este projeto foi o **meu primeiro contato com Python** e, na verdade,  
 **meu primeiro projeto com qualquer linguagem de programação**.
